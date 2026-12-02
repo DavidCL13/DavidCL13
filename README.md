@@ -19,10 +19,6 @@
 - Me especializo en ciberseguridad y la aplico al diseño y desarrollo de cada sistema.
 - Despliego y opero en la nube con AWS.
 
-### En qué trabajo
-
-Actualmente desarrollo una plataforma de **control de acceso y seguridad**: backend, panel administrativo, app móvil, monitoreo en tiempo real e integración con dispositivos, además de funciones con IA.
-
 ### Tecnologías
 
 **Backend**
